@@ -1,0 +1,167 @@
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    transition: all 0.2s ease-in;
+    z-index: 100;
+    background-color: #cdedfc;
+}
+
+.header {
+    justify-content: space-between;
+    position: relative;
+}
+
+.scroll header {
+    background-color: #fff;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.header__menu {
+    gap: 10px;
+}
+
+.header__menu li {
+    padding: 20px 0;
+}
+
+.header__menu a {
+    display: block;
+    padding: 5px 10px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+body:not(.scroll) .header__menu a:hover {
+    background-color: #ddf3fd;
+}
+
+.scroll .header__menu a:hover {
+    color: #8fd0cb;
+}
+
+.header__right {
+    gap: 60px;
+}
+
+.header-cart {
+    display: block;
+    width: 24px;
+    height: 24px;
+    background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzIxOV81NzkxKSI+CjxwYXRoIGQ9Ik0xIDFINS4xMzUzTDYuNjA4NDUgMTUuNTY2M0M2LjY2OTY4IDE1Ljk2NzkgNi44NzQ3NyAxNi4zMzM5IDcuMTg1OTUgMTYuNTk2OUM3LjQ5NzExIDE2Ljg2IDcuODkzMzkgMTcuMDAyMyA4LjMwMTc0IDE2Ljk5NzdIMTguOTY5NEMxOS4zMzg3IDE3LjAxNjkgMTkuNzA0MiAxNi45MTUzIDIwLjAwOTggMTYuNzA4NUMyMC4zMTU2IDE2LjUwMTggMjAuNTQ0OSAxNi4yMDEyIDIwLjY2MjcgMTUuODUyNkwyMi45MTQ4IDkuMTE2NzNDMjIuOTk4OCA4Ljg2MzQ5IDIzLjAyMTEgOC41OTQwMyAyMi45Nzk4IDguMzMwNTVDMjIuOTM4NyA4LjA2NzA2IDIyLjgzNSA3LjgxNzA4IDIyLjY3NzcgNy42MDExNkMyMi41MTM4IDcuMzcxNiAyMi4yOTQ1IDcuMTg2NTggMjIuMDQwMiA3LjA2MzAxQzIxLjc4NTkgNi45Mzk0NiAyMS41MDQzIDYuODgxMzEgMjEuMjIxNSA2Ljg5Mzg5SDUuNzI3OTUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS4xNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxwYXRoIGQ9Ik0xOSAyM0MxOC40NDc4IDIzIDE4IDIyLjU1MjIgMTggMjJDMTggMjEuNDQ3OCAxOC40NDc4IDIxIDE5IDIxQzE5LjU1MjIgMjEgMjAgMjEuNDQ3OCAyMCAyMkMyMCAyMi41NTIyIDE5LjU1MjIgMjMgMTkgMjNaIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBkPSJNOCAyM0M3LjQ0NzcgMjMgNyAyMi41NTIyIDcgMjJDNyAyMS40NDc4IDcuNDQ3NyAyMSA4IDIxQzguNTUyMjggMjEgOSAyMS40NDc4IDkgMjJDOSAyMi41NTIyIDguNTUyMjggMjMgOCAyM1oiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS4xNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMjE5XzU3OTEiPgo8cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IndoaXRlIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==);
+    position: relative;
+}
+
+.header-cart.active {
+    cursor: pointer;
+}
+
+.header-cart.active span {
+    display: none;
+}
+
+.header-cart.active span {
+    display: inline-flex;
+    position: absolute;
+    background-color: #f85f89;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 13px;
+    width: 18px;
+    height: 18px;
+    justify-content: center;
+    top: -5px;
+    right: -4px;
+    line-height: 18px;
+}
+
+.mobile-header, .mobile-menu {
+    display: none;
+}
+
+@media (max-width: 1100px) {
+    .header__right {
+        gap: 30px;
+    }
+
+    .header__menu {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 1000px) {
+    main {
+        padding-top: 55px;
+    }
+
+    .header {
+        display: none;
+    }
+
+    header {
+        background-color: #fff;
+    }
+
+    .mobile-header {
+        display: block;
+    }
+
+    .mobile-header__box {
+        justify-content: space-between;
+    }
+
+    .mobile-header__menu {
+        width: 30px;
+        position: relative;
+        flex-direction: column;
+        gap: 4px;
+        cursor: pointer;
+    }
+
+    .mobile-header__menu div, .mobile-header__menu::before, .mobile-header__menu::after {
+        content: '';
+        width: 100%;
+        height: 3px;
+        background-color: #33355e;
+    }
+
+    .mobile-header__logo {
+        display: block;
+        padding: 10px;
+    }
+
+    .mobile-header__logo img {
+        width: 40px;
+        display: block;
+    }
+
+    .mobile-menu {
+        position: fixed;
+        background-color: #fff;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        padding: 90px 20px 20px;
+    }
+
+    .mobile-menu.active {
+        display: block;
+    }
+
+    .mobile-menu__box {
+        position: relative;
+    }
+
+    .mobile-menu__items {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 20px;
+    }
+
+    .mobile-menu__close {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+    }
+}

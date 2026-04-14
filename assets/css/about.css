@@ -1,0 +1,39 @@
+.about {
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about__description {
+    width: 50%;
+}
+
+.about__photo {
+    width: 40%;
+}
+
+.about__photo img {
+    display: block;
+    max-width: 100%;
+}
+
+@media (max-width: 1200px){
+    .about__description {
+        width: 50%;
+    }
+}
+
+@media (max-width: 900px) {
+    .about {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .about__description{
+        width: 100%;
+    }
+
+    .about__photo {
+        width: 100%;
+        max-width: 400px;
+    }
+}

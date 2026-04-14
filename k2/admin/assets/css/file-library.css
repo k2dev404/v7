@@ -1,0 +1,97 @@
+body {
+    background: #fff;
+}
+
+.file-library {
+    height: 100%;
+    position: relative;
+    padding: 77px 20px 20px 20px;
+}
+
+.file-library-table-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #fff;
+    z-index: 1;
+}
+
+.file-library-table-top .nav-back {
+    padding: 0;
+}
+
+.file-library-window {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.file-library-window-top {
+    width: 100%;
+}
+
+.file-library-window-body {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.file-library-window-left {
+    height: 100%;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.file-library-window-left .table-scroll {
+    overflow: unset;
+}
+
+.file-library-window-right {
+    width: 200px;
+    padding: 0 0 10px 10px;
+}
+
+.file-library-preview-photo {
+    background: #f9f9f9;
+    border: 1px solid #f2f2f2;
+    width: 200px;
+    height: 159px;
+    display: table-cell;
+    vertical-align: middle;
+    text-align: center;
+    overflow: hidden;
+}
+
+.file-library-preview-photo img {
+    max-width: 180px;
+    height: auto;
+    max-height: 148px;
+    display: block;
+    margin: auto;
+}
+
+.file-library-preview-button {
+    padding: 10px;
+    text-align: center;
+}
+
+.file-library-preview-file-name {
+    padding-bottom: 10px;
+    font-weight: bold;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.file-library-preview-control {
+    display: none;
+}

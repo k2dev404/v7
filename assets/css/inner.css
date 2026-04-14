@@ -1,0 +1,72 @@
+.breadcrumb {
+    margin: 20px 0 0;
+}
+
+.breadcrumb__item {
+    display: inline-block;
+    color: #a9a9a9;
+}
+
+.breadcrumb a::after {
+    content: ' / ';
+    display: inline-block;
+    margin: 0 8px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0 0 30px;
+    font-family: "Neucha", cursive;
+    letter-spacing: 2px;
+}
+
+.inner {
+    padding-bottom: 60px;
+}
+
+.counter {
+    border: 1px solid #001;
+    padding: 0 10px;
+    display: inline-flex;
+}
+
+.counter__action {
+    width: 30px;
+    height: 38px;
+    overflow: hidden;
+    text-align: center;
+    line-height: 38px;
+    background: url("/assets/images/icon/counter_minus.svg") center no-repeat;
+    background-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+.counter__action[data-operation="plus"] {
+    background-image: url("/assets/images/icon/counter_plus.svg");
+}
+
+.counter input {
+    text-align: center;
+    font-size: 18px;
+    width: 30px;
+    border: none;
+    background: #fff0;
+    outline: none;
+}
+
+@media (max-width: 700px){
+    h1 {
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    main {
+        padding-top: 55px;
+    }
+
+    .breadcrumb {
+        display: none;
+    }
+}

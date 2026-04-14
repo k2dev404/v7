@@ -1,0 +1,86 @@
+.menu-section a:hover, .menu-section-item-active a {
+    background-color: #2e394d;
+}
+
+.menu-item:hover {
+    opacity: 1;
+}
+
+.nav-back a:hover {
+    color: #000;
+}
+
+.menu-item:hover > a {
+    background-color: #fff;
+}
+
+.menu-item:hover > a {
+    color: #000;
+}
+
+.tab-menu a:hover, .tab-menu-sub a:hover {
+    color: #000;
+}
+
+.menu-item:hover .menu-title, .menu-item:hover .menu-arrow, .modal-close:hover {
+    color: #000;
+    text-shadow: none;
+}
+
+.menu-item--hover .menu-item-pop {
+    display: table;
+}
+
+.user-panel a:hover {
+    color: #fff;
+}
+
+.hover-black:hover {
+    color: #000;
+}
+
+.table tr:not(.table-disable-hover):not(.table-tr-checked):hover td {
+    background-color: #fef8dc;
+}
+
+.hover-blue:hover {
+    color: #4798e8;
+}
+
+.hover-red:hover {
+    color: #f03c3c;
+}
+
+.hover-green:hover {
+    color: #78cb5f;
+}
+
+.table-setting:hover {
+    color: var(--btn-base);
+}
+
+.btn:not(.btn-white):hover {
+    background-color: var(--btn-base-hover);
+    text-shadow: none;
+}
+
+.btn-white:hover {
+    color: #000;
+    text-shadow: none;
+}
+
+.nav-page a:hover {
+    background-color: #f9f9f9;
+}
+
+.modal-action-btn:hover {
+    opacity: 1;
+}
+
+.table-icon-more-pop a:hover {
+    background-color: #f3f3f3;
+}
+
+.form input:not(.btn):focus, .form textarea:focus {
+    border-color: #5fc2d5;
+}

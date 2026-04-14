@@ -1,0 +1,139 @@
+.modal-seo-sitemap {
+    height: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-seo-sitemap-progress {
+    font-size: 15px;
+}
+
+textarea.seo-tag-textarea {
+    height: 50px;
+    resize: vertical;
+    max-width: 500px;
+}
+
+.seo-tag-label {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.seo-tag-button {
+    display: inline-block;
+    position: relative;
+}
+
+.seo-tag-icon {
+    font-size: 15px;
+    font-weight: 900;
+    cursor: pointer;
+    z-index: 1;
+    display: inline-block;
+    line-height: 25px;
+    padding: 0 5px;
+    /*border: 1px solid #f2f2f2;*/
+    margin-left: 5px;
+}
+
+.seo-tag-menu {
+    position: absolute;
+    background: #fff;
+    border: 1px solid #f2f2f2;
+    margin-top: 8px;
+    text-align: left;
+    z-index: 100;
+    padding: 5px 0;
+
+    display: none;
+    white-space: nowrap;
+}
+
+.seo-tag-menu-body {
+    overflow-y: auto;
+    max-height: 200px;
+}
+
+.seo-tag-button-show .seo-tag-menu {
+    display: block;
+}
+
+.seo-tag-menu-section {
+    display: block;
+    padding: 7px 25px 7px 10px;
+    font-style: italic;
+}
+
+.seo-tag-menu a {
+    display: block;
+    padding: 7px 25px 7px 10px;
+    text-decoration: none;
+    color: #2a2c2e;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.seo-tag-menu a:hover {
+    background-color: #f3f3f3;
+}
+
+.seo-tag-menu-bottom {
+    padding: 10px 10px;
+}
+
+.shop-table-group {
+    margin: 0 0 15px 0;
+    width: 100%;
+}
+
+.shop-table-group tr td {
+    padding: 5px;
+}
+
+.shop-table-group tr td:first-child {
+    text-align: right;
+    width: 150px
+}
+
+.shop-table-group tr td:last-child {
+    color: #000;
+}
+
+.shop-table-cart {
+    margin-bottom: 15px;
+}
+
+.shop-table-status {
+    display: flex;
+    align-items: center;
+}
+
+.shop-table-status .btn {
+    margin-left: 10px;
+    line-height: 33px;
+}
+
+.shop-table-status select {
+    padding-right: 30px;
+}
+
+.shop-form-product-prop {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.shop-form-product-prop .form-item-field {
+    width: 50%;
+}
+
+.shop-form-product-prop .form-item-field:last-child {
+    margin-left: 5px;
+}
+
+.stock-field-group {
+    padding: 10px;
+}

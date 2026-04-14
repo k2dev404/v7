@@ -1,0 +1,49 @@
+<?php
+/**
+ * @var $this Admin
+ * @var $request Request
+ * @var array $current
+ * @var $session Session
+ */
+
+use K2\Admin\Admin;
+use K2\System\Request;
+use K2\System\Session;
+use K2\Field\Html;
+
+$this->showMessage();
+
+$type = $request->getRequest('type');
+
+$fieldObj = new K2\Field\Field();
+$htmlObj = new Html();
+$types = $fieldObj->getTypes();
+
+if (!in_array($type, [
+    'input',
+    'textarea',
+    'checkbox',
+    'select',
+    'file',
+    'reference',
+    'hidden'
+])) {
+    $type = 'input';
+}
+
+?>
+<form action="add.php?id=<?= $this->data['component']['id'] ?>&type=<?= $type ?>" method="post" class="form">
+    <?php
+    include_once $_SERVER['DOCUMENT_ROOT'] . '/k2/admin/dev/field/type/add.php';
+    include_once $_SERVER['DOCUMENT_ROOT'] . '/k2/admin/dev/field/type/' . $type . '/add.php';
+    ?>
+    <div class="form-required-message">
+        <span class="form-star">*</span> — поля, обязательные для заполнения
+    </div>
+    <div class="form-sub">
+        <input type="submit" name="save" value="Сохранить" class="btn form-sub-add">
+        <input type="submit" name="apply" value="Применить" class="btn form-sub-apply">
+        <a href="/k2/admin/dev/component/field/element/?id=<?= $this->data['component']['id'] ?>"
+           class="btn btn-white form-sub-cancel ajax-link">Отменить</a>
+    </div>
+</form>

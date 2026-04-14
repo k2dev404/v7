@@ -1,0 +1,456 @@
+.form-sub {
+    margin: 20px 0 0;
+    min-height: 37px;
+}
+
+.form-sub .btn {
+    margin-right: 5px;
+}
+
+.form-sub--fly {
+    position: fixed;
+    bottom: 0;
+    background-color: #fff;
+    width: 100%;
+    padding: 20px;
+    margin-left: -20px;
+    border-top: 1px solid #eee;
+}
+
+.form-sub .btn:last-child {
+    margin-right: 0;
+}
+
+.form-item {
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.form-item-name {
+    margin: 0 0 5px;
+}
+
+.form input[type="text"], .form input[type="email"], .form input[type="password"], .form input[type="file"], .form select, .form textarea {
+    display: block;
+    padding: 8px;
+    border: 1px solid #eee;
+    width: 100%;
+    max-width: 500px;
+    background-color: #f5f6f8;
+    font-size: 12px;
+}
+
+.form textarea {
+    max-width: 100%;
+    height: 150px;
+    resize: vertical;
+}
+
+.form textarea[data-code="true"] {
+    height: 250px;
+    resize: vertical;
+}
+
+.form select:not([multiple]) {
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+    background: #f5f6f8 url('/k2/admin/assets/images/icon/select.png') right .75rem center no-repeat;
+}
+
+.form-required-message {
+    margin-top: 40px;
+}
+
+.form-star {
+    color: #ef6e6e;
+}
+
+.form-group {
+    border: 1px solid #eee;
+}
+
+.form-group-title {
+    padding: 12px 16px;
+    background-color: #fff;
+    border-bottom: 1px solid #4798e8;
+    color: #5f5f5f;
+}
+
+.form-group-box {
+    padding: 10px 16px 0;
+}
+
+.field-group input[type="text"], .field-group input[type="email"], .field-group input[type="password"], .field-group input[type="file"], .field-group textarea, .field-group select {
+    max-width: 490px !important;
+}
+
+.file-control {
+    max-width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.file-control-item {
+    border: 1px solid #eee;
+    padding: 3px;
+    margin: 10px 0 0 0;
+    background-color: #fff;
+    width: 245px;
+    position: relative;
+}
+
+.file-control-item-box {
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.file-control-col-data {
+    max-width: 300px;
+    padding-left: 10px;
+}
+
+.file-control-col {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.file-control-col-photo {
+    width: 50px;
+    height: 50px;
+    background-color: #f9f9f9;
+}
+
+.file-control-col-photo img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: auto;
+    object-fit: cover;
+}
+
+.file-control-col-control {
+    width: 25px;
+    position: relative;
+}
+
+.file-control-col-data {
+    margin: 0 10px 0;
+    width: 100%;
+}
+
+.file-control-col-control-delete {
+    display: block;
+    width: 12px;
+    height: 12px;
+    position: absolute;
+    top: 5px;
+    right: 3px;
+    opacity: 0.6;
+    color: red;
+}
+
+.file-control-col-control-edit {
+    display: block;
+    width: 12px;
+    height: 12px;
+    position: absolute;
+    right: 3px;
+    bottom: 3px;
+    color: #777;
+}
+
+.file-control-col-data-name {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.icon-hover {
+    opacity: 0.5;
+}
+
+.icon-hover:hover {
+    opacity: 1;
+}
+
+.file-control-col-data-alt {
+    display: none;
+    padding-top: 5px;
+}
+
+.file-control-show-alt .file-control-col-data-alt {
+    display: block;
+    /*position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;*/
+}
+
+.file-control-show-alt .file-control-col-data-size {
+    display: none;
+}
+
+.file-control-show-alt .file-control-col-control-edit::after {
+    content: ' ';
+    position: absolute;
+    width: 12px;
+    height: 1px;
+    background-color: #fe552d;
+    margin: 6px 0 0 0;
+    transform: rotate(45deg);
+    left: 0;
+    top: 0;
+}
+
+.file-control-col-data-alt-input {
+    height: 25px !important;
+    line-height: 25px !important;
+}
+
+.file-control-move-layer {
+    height: 58px;
+    margin: 10px 0 0 0;
+    background-color: #fff1c1;
+    border: 1px dashed #e2dd79;
+    width: 245px;
+}
+
+.file-control-col-data-size {
+    font-size: 11px;
+    padding-top: 5px;
+}
+
+.complete-fade {
+    background-color: #78cb5f;
+    color: #fff;
+    position: fixed;
+    right: 38px;
+    top: 80px;
+    min-width: 200px;
+    text-align: center;
+    padding: 10px;
+    animation: slide 1s ease 3s forwards;
+    z-index: 9999;
+}
+
+.form-item-note {
+    font-size: 11px;
+    font-style: italic;
+    padding: 5px 0;
+    color: #6c758c;
+}
+
+.field-group {
+    border: 1px solid #ececec;
+    padding: 10px 10px 1px 10px;
+    margin-bottom: 15px;
+}
+
+.field-group-title {
+    font-weight: bold;
+    background-color: #f2f3f4;
+    margin: -10px -10px 15px;
+    padding: 10px;
+    color: #5c5c5c;
+}
+
+.form-item-right {
+    text-align: right;
+    margin-bottom: -20px;
+}
+
+.icon-remove-mini {
+    width: 20px;
+    height: 20px;
+    background: url('/k2/admin/assets/images/icon/modal.png') 0 0 no-repeat;
+    opacity: 0.6;
+    display: inline-block;
+}
+
+.icon-remove-mini:hover {
+    opacity: 1;
+}
+
+.form-input-small {
+    width: 48px !important;
+}
+
+.form-item-field-radio {
+    padding-top: 5px;
+}
+
+.form-item-field-radio label {
+    margin-right: 30px;
+}
+
+@keyframes slide {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+.form-info {
+    background-color: #fff;
+    padding: 5px 20px;
+    color: #000;
+    max-width: 500px;
+    margin: 0 0 20px;
+    border: 1px dashed #ffe29e;
+    position: relative;
+}
+
+.form-info p {
+    margin: 10px 0;
+}
+
+.form-tab-content {
+    padding: 20px 20px 5px;
+    background-color: #fff;
+    border: 1px solid #e7e7e7;
+}
+
+.form-tab-item {
+    display: none;
+}
+
+.form-tab-item-active {
+    display: block;
+}
+
+.form-tab-link {
+    margin: 0 1px -1px;
+    display: inline-flex;
+}
+
+.form-tab-link a {
+    display: inline-block;
+    padding: 0 20px;
+    line-height: 35px;
+    position: relative;
+    border: 1px solid #e7e7e7;
+    margin-left: -1px;
+    color: #6c758c;
+    white-space: nowrap;
+    background: #f5f6f8;
+}
+
+a.form-tab-link-active {
+    background: #fff;
+    border-bottom-color: transparent;
+}
+
+.transcription-label {
+    position: relative;
+    display: flex;
+}
+
+.transcription-label input {
+    display: inline-block !important;
+}
+
+.transcription-icon {
+    font-size: 15px;
+    font-weight: 900;
+    cursor: pointer;
+    z-index: 1;
+    display: inline-block;
+    line-height: 33px;
+    padding: 0 5px;
+}
+
+.form-item-field-labels {
+    margin-right: 20px;
+}
+
+.form-item-field-label-data {
+    display: inline-block;
+}
+
+.calendar-label {
+    position: relative;
+    display: inline-block;
+}
+
+.calendar-icon {
+    font-size: 16px;
+    position: absolute;
+    display: block;
+    height: 20px;
+    z-index: 1;
+    top: 8px;
+    right: 7px;
+    cursor: pointer;
+}
+
+.form input[data-type^='date'] {
+    width: 150px;
+    background: #f5f6f8 url('/k2/admin/assets/images/icon/calendar.png') no-repeat top 7px right 5px;
+    padding-right: 30px;
+}
+
+.domain-add-root {
+    border-bottom: 1px dotted #ccc;
+    color: forestgreen;
+}
+
+textarea.textarea-full-height {
+    height: 300px;
+    resize: vertical;
+}
+
+textarea.form-textarea-mini {
+    height: 80px;
+}
+
+.form-info-item-title {
+    display: inline-block;
+    width: 105px;
+}
+
+.form-info a {
+    border-bottom: 1px solid #d8d8d8;
+}
+
+.form-info-login {
+    margin-left: 10px;
+}
+
+.form-info-icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+
+.form-info-icon span {
+    font-size: 17px;
+}
+
+.form-info-show .form-info-icon span {
+    transform: rotate(180deg);
+}
+
+.form-info-show .form-info-box {
+    display: none;
+}
+
+.form-info-title {
+    padding: 5px 0;
+    color: #6c758c;
+}
+
+.form-offer {
+    padding-bottom: 15px;
+}
+
+.form-offer .table-top {
+    display: none;
+}

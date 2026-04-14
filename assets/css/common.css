@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --color-main: #03be7f;
+    --color-white: #fff;
+}
+
+html, body {
+    margin: 0;
+    font-size: 16px;
+    font-family: "Open Sans", sans-serif;
+    color: #33355e;
+    line-height: 1.6;
+}
+
+ul, li {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+a {
+    color: #33355e;
+    text-decoration: none;
+}
+
+main {
+    padding: 77px 0 30px;
+    flex: 1;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.grid {
+    display: grid;
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.box {
+    margin: auto;
+    max-width: 1200px;
+    padding: 0 60px;
+    position: relative;
+}
+
+button {
+    cursor: pointer;
+}
+
+section {
+    margin: 0 0 60px;
+}
+
+.title {
+    font-size: 40px;
+    text-align: center;
+    margin: 30px 0;
+    font-family: "Neucha", cursive;
+    letter-spacing: 2px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+}
+
+.btn-primary {
+    background-color: #ffbc00;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #33355e;
+}
+
+.btn-blue {
+    background-color: #33355e;
+    color: #fff;
+}
+
+.btn-blue:hover {
+    opacity: 0.7;
+}
+
+.close {
+    display: block;
+    width: 24px;
+    height: 24px;
+    background: url("../images/icon/close.svg") center no-repeat;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.close:hover {
+    background-image: url("../images/icon/close_hover.svg");
+}
+
+.hide {
+    display: none;
+}
+
+.message-done {
+    color: #000;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    display: none;
+}
+
+@media (max-width: 1200px) {
+    .box {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+
+@media (max-width: 900px) {
+    .box {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    section {
+        margin-bottom: 30px;
+    }
+
+    .title {
+        font-size: 30px;
+        margin: 10px 0;
+    }
+}

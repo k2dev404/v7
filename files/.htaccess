@@ -1,0 +1,6 @@
+<IfModule mod_mime.c>
+	<Files ~ \.(?i:php|phtml|pl|asp|aspx|cgi|dll|exe|shtm|shtml|fcg|fcgi|fpl|asmx|pht|py|psp|rb|var)>
+		SetHandler text/plain
+		ForceType text/plain
+	</Files>
+</IfModule>

@@ -1,0 +1,1 @@
+<a href="?order=<?= $this->result['order']['id'] ?>&print=1" target="_blank" class="payment-order-print-button">Распечатать бланк заказа</a>

@@ -1,0 +1,30 @@
+DirectoryIndex index.php
+AddDefaultCharset UTF-8
+
+Options -Indexes
+Options +FollowSymLinks
+
+<IfModule mod_rewrite.c>
+    RewriteEngine on
+    RewriteBase /
+
+    # С www на без www
+    #RewriteCond %{HTTP_HOST} ^www\.(.*)$
+    #RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
+
+    # Добавление слеша в конце пути
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} !(.*)(/|\.html)$
+    RewriteRule ^(.*[^/])$ $1/ [L,R=301]
+
+    # С индекса на главную
+    RewriteCond %{THE_REQUEST} ^(GET|HEAD)\ /index\.(php|htm)
+    RewriteRule .* / [L,R=301]
+
+    # Передаем запрос обработчику
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-l
+    RewriteRule ^(.*)$ /index.php [L]
+</IfModule>

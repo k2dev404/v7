@@ -1,0 +1,1 @@
+<iframe src="/k2/admin/system/file-library/manager.php" width="100%" height="100%" frameborder="0" name="ifr" scrolling="no" id="ifr"></iframe>

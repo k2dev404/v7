@@ -1,0 +1,21 @@
+<?php
+return [
+    '/message/'              => 'Сообщения',
+    '/dev/component/'            => 'Компоненты',
+    '/dev/form/'             => 'Формы',
+    '/dev/design/'           => 'Шаблоны дизайна',
+    '/dev/nav/'              => 'Шаблоны навигации',
+    '/dev/email/'            => 'Шаблоны писем',
+    '/dev/field/'            => 'Поля',
+    '/dev/field/site/'       => 'Для сайта',
+    '/dev/field/section/'    => 'Для разделов',
+    '/dev/field/user/'       => 'Для пользователей',
+    '/user/'                 => 'Пользователи',
+    '/user/group/'           => 'Группы',
+    '/setting/'              => 'Настройки',
+    '/setting/select/'       => 'Списки',
+    '/setting/site/'         => 'Сайты',
+    '/setting/file-manager/' => 'Файловый менеджер',
+    '/setting/update/'       => 'Обновления',
+    '/setting/tool/'         => 'Инструменты',
+];

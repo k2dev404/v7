@@ -1,0 +1,136 @@
+.product {
+    gap: 50px;
+    align-items: start;
+    margin-top: 30px;
+}
+
+.product__gallery {
+    width: 50%;
+    max-width: 500px;
+    --swiper-navigation-color: #ffbc00;
+    --swiper-pagination-bullet-inactive-color: #33355e;
+    --swiper-pagination-bullet-inactive-opacity: 1;
+    --swiper-pagination-color: #ffbc00;
+    --swiper-pagination-bottom: 15px;
+}
+
+.product__description {
+
+}
+
+.product__gallery {
+    position: relative;
+    overflow: hidden;
+}
+
+.product__gallery a {
+    display: block;
+}
+
+.product__gallery img {
+    width: 100%;
+    background-color: #fbfbfb;
+}
+
+.fancybox-image {
+    background-color: #fbfbfb;
+}
+
+.product__photo {
+    position: relative;
+}
+
+.product__preview .swiper-wrapper {
+    gap: 10px;
+}
+
+.product__preview .swiper-slide {
+    width: 25%;
+    flex-shrink: unset;
+    cursor: pointer;
+}
+
+.swiper-slide-thumb-active {
+    opacity: 0.3;
+}
+
+.product__prices {
+    gap: 30px;
+    font-size: 24px;
+}
+
+.product__description h1 {
+    margin-bottom: 20px;
+}
+
+.product__basket {
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.product__basket .btn {
+    height: 40px;
+}
+
+.props {
+    margin-top: 40px;
+}
+
+.prop {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.prop__title {
+    margin-right: 10px;
+    opacity: .6;
+}
+
+@media (max-width: 900px) {
+    .product {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product__gallery, .product__description {
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+@media (min-width: 500px) {
+    .gallery__pagination {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .product {
+        gap: 0;
+    }
+    .product__basket .btn {
+        font-size: 0;
+        letter-spacing: 0;
+        width: 100%;
+        display: block;
+    }
+
+    .product__basket .btn::after {
+        content: 'В корзину';
+        font-size: 16px;
+    }
+
+    .product__preview, .gallery__nav {
+        display: none;
+    }
+
+    .product__prices {
+        font-size: 16px;
+    }
+
+    .product {
+        margin-top: 10px;
+    }
+}
